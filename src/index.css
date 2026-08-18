@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-burgundy: #721c24;
+  --color-burgundy-dark: #4a1217;
+  --color-cream: #fdfbf7;
+  --color-cream-dark: #f0ebe1;
+  --color-gold: #d4af37;
+  --color-gold-hover: #b5952f;
+  --color-darkbrown: #3e2723;
+  
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Poppins", sans-serif;
+}
+
+body {
+  @apply font-body bg-cream text-darkbrown antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-heading text-burgundy;
+}

@@ -1,0 +1,8 @@
+{
+  "name": "JP'S KITCHEN",
+  "description": "Premium Indian sweets brand specializing in handcrafted sweets made with quality ingredients.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
